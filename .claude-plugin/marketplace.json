@@ -17,6 +17,19 @@
         "utility",
         "misc"
       ]
+    },
+    {
+      "name": "madr",
+      "source": "./plugins/madr",
+      "description": "Write and edit Markdown Architectural Decision Records (MADR) with the /adr skill",
+      "version": "0.1.0",
+      "category": "documentation",
+      "keywords": [
+        "adr",
+        "madr",
+        "decision-records",
+        "architecture"
+      ]
     }
   ]
 }

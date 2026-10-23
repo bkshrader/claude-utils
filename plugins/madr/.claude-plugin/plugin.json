@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "madr",
+  "version": "0.1.0",
+  "description": "Write and edit Markdown Architectural Decision Records (MADR 4.0.0) with the /adr skill",
+  "author": {
+    "name": "bkshrader",
+    "email": "bradleykshrader@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["adr", "madr", "decision-records", "architecture", "documentation"]
+}
