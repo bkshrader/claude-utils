@@ -17,6 +17,18 @@
         "utility",
         "misc"
       ]
+    },
+    {
+      "name": "clean-code",
+      "source": "./plugins/clean-code",
+      "description": "Clean Code heuristics for writing, reviewing, and refactoring code, with per-language idiom references",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": [
+        "clean-code",
+        "code-review",
+        "refactoring"
+      ]
     }
   ]
 }

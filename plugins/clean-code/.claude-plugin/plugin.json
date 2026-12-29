@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "clean-code",
+  "version": "0.1.0",
+  "description": "Clean Code heuristics for writing, reviewing, and refactoring code, with per-language idiom references",
+  "author": {
+    "name": "bkshrader",
+    "email": "bradleykshrader@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["clean-code", "code-review", "refactoring"]
+}
