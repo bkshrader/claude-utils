@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "tangent",
+  "version": "0.1.0",
+  "description": "Explore a tangent in a /branch session and bring a summary of it back to the session it came from",
+  "author": {
+    "name": "bkshrader",
+    "email": "bradleykshrader@gmail.com"
+  },
+  "keywords": ["session", "branch", "spike", "tangent"]
+}
