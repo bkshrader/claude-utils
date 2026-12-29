@@ -12,6 +12,13 @@
 #   <baseline-file>  baseline written by start.sh, or "none"
 set -u
 
+# Without associative arrays, bash evaluates a path used as a subscript as
+# arithmetic, which can run commands embedded in a file name.
+if ((BASH_VERSINFO[0] < 4)); then
+  echo "changes.sh requires bash 4 or later" >&2
+  exit 1
+fi
+
 dir="$1"
 since="$2"
 head="${3:-none}"
@@ -28,7 +35,7 @@ fi
 
 cd "$(git -C "$dir" rev-parse --show-toplevel)" || exit 1
 
-declare -A start_hash
+declare -A start_hash || exit 1
 if [ "$baseline" != none ] && [ -f "$baseline" ]; then
   while IFS=$'\t' read -r hash path; do
     start_hash["$path"]=$hash
@@ -37,7 +44,7 @@ fi
 
 # Candidates: files dirty at the start, files dirty now, and files touched by
 # commits made since the start.
-declare -A candidates
+declare -A candidates || exit 1
 for path in "${!start_hash[@]}"; do candidates["$path"]=1; done
 while IFS= read -r -d '' entry; do
   code="${entry:0:2}"
